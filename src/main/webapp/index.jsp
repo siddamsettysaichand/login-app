@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Puppy Paradise - Login</title>
+
+    <title>Kitty Paradise - Login</title>
 
     <style>
         * {
@@ -14,7 +15,7 @@
         body {
             margin: 0;
             font-family: Arial, sans-serif;
-            background: linear-gradient(135deg, #fff1d6, #d8f5e5);
+            background: linear-gradient(135deg, #ffe1ec, #d9f5df);
             min-height: 100vh;
             display: flex;
             justify-content: center;
@@ -24,93 +25,120 @@
 
         .main-container {
             display: flex;
-            max-width: 950px;
+            max-width: 1000px;
             width: 100%;
             background: white;
             border-radius: 20px;
             overflow: hidden;
-            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.15);
         }
 
+        /* Left Section */
         .left-section {
             width: 50%;
             padding: 35px;
             text-align: center;
-            background: #fff0d5;
+            background: #fff0d8;
         }
 
         .left-section h1 {
-            color: #8b4513;
+            color: #d6336c;
+            font-size: 34px;
         }
 
-        .puppy-image {
+        .cat-image {
             width: 100%;
-            height: 310px;
+            height: 320px;
             object-fit: cover;
             border-radius: 15px;
         }
 
-        .left-section p {
-            color: #704214;
-            line-height: 1.6;
+        .left-section h2 {
+            color: #a0522d;
         }
 
+        .left-section p {
+            color: #704214;
+            line-height: 1.7;
+        }
+
+        /* Right Section */
         .right-section {
             width: 50%;
-            padding: 40px;
+            padding: 45px 40px;
         }
 
         .right-section h2 {
             text-align: center;
-            color: #e58b35;
+            color: #d6336c;
+            font-size: 30px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #555;
         }
 
         label {
             display: block;
-            margin-top: 18px;
+            margin-top: 20px;
             font-weight: bold;
+            color: #333;
         }
 
         input[type=text],
         input[type=password] {
             width: 100%;
-            padding: 13px;
-            margin: 8px 0;
+            padding: 14px;
+            margin-top: 8px;
             border: 1px solid #ccc;
             border-radius: 8px;
+            font-size: 15px;
+        }
+
+        input:focus {
+            outline: 2px solid #f78fb3;
+            border-color: #d6336c;
         }
 
         button {
             width: 100%;
-            background: #f2a541;
+            background: #e8437a;
             color: white;
             padding: 14px;
-            margin-top: 20px;
+            margin-top: 25px;
             border: none;
             border-radius: 8px;
             cursor: pointer;
-            font-size: 16px;
+            font-size: 17px;
+            font-weight: bold;
         }
 
         button:hover {
-            background: #d98522;
+            background: #c92a62;
         }
 
         .remember {
-            margin-top: 15px;
+            margin-top: 18px;
         }
 
         .bottom-section {
             margin-top: 20px;
-            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
         }
 
         .cancelbtn {
-            background: #e76f51;
+            width: auto;
+            padding: 12px 25px;
+            margin: 0;
+            background: #ff795e;
         }
 
         a {
-            color: #d98522;
+            color: #d6336c;
         }
 
         @media (max-width: 700px) {
@@ -122,6 +150,10 @@
             .right-section {
                 width: 100%;
             }
+
+            .right-section {
+                padding: 30px 25px;
+            }
         }
     </style>
 </head>
@@ -130,37 +162,40 @@
 
 <div class="main-container">
 
-    <!-- Puppy Graphics Section -->
+    <!-- Left Side: Cats and Children -->
+
     <div class="left-section">
 
-        <h1>🐶 Puppy Paradise 🐾</h1>
+        <h1>🐱 Kitty Paradise 🐾</h1>
 
         <img
-            class="puppy-image"
-            src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=800"
-            alt="Cute Golden Retriever puppy"
+            class="cat-image"
+            src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=900"
+            alt="Cute fluffy cats"
         >
 
         <h2>Play, Love & Happiness!</h2>
 
         <p>
-            🐕 Happy puppies, happy children! 👧🧒
-            <br>
+            🐈 Happy Kittens, Happy Kids! 👧🧒
+            <br><br>
             Welcome to a wonderful world of friendship,
-            fun, and adorable puppies.
+            fun, and adorable little kittens.
         </p>
 
-        <h2>🐾 🦴 🐶 🐾</h2>
+        <h2>🐾 🐱 🧶 🐾</h2>
 
     </div>
 
-    <!-- Login Form Section -->
+
+    <!-- Right Side: Login Form -->
+
     <div class="right-section">
 
-        <h2>Welcome Back!</h2>
+        <h2>Welcome Back! 🐱</h2>
 
-        <p style="text-align:center;">
-            Login to Puppy Paradise
+        <p class="subtitle">
+            Login to Kitty Paradise
         </p>
 
         <form action="action_page.php" method="post">
@@ -170,8 +205,8 @@
             <input
                 type="text"
                 id="uname"
-                placeholder="Enter Username"
                 name="uname"
+                placeholder="Enter Username"
                 required
             >
 
@@ -180,31 +215,37 @@
             <input
                 type="password"
                 id="psw"
-                placeholder="Enter Password"
                 name="psw"
+                placeholder="Enter Password"
                 required
             >
 
-            <button type="submit">Login 🐶</button>
+            <button type="submit">
+                🐾 Login
+            </button>
 
             <div class="remember">
-                <input type="checkbox"
-                       checked
-                       name="remember">
+                <input
+                    type="checkbox"
+                    checked
+                    name="remember"
+                >
                 Remember me
             </div>
 
             <div class="bottom-section">
 
-                <button type="button"
-                        class="cancelbtn"
-                        onclick="document.querySelector('form').reset()">
+                <button
+                    type="button"
+                    class="cancelbtn"
+                    onclick="document.querySelector('form').reset()"
+                >
                     Cancel
                 </button>
 
-                <p>
+                <span>
                     Forgot <a href="#">password?</a>
-                </p>
+                </span>
 
             </div>
 
